@@ -19,7 +19,7 @@ public class Main {
         try (Scanner scanner = new Scanner(System.in)) {
             while (true) {
                 mostrarMenu();
-                System.out.print("Elegí un ejercicio (0 para salir): ");
+                System.out.print("Elegí una opción: ");
 
                 String entrada = scanner.nextLine().trim();
                 int opcion;
@@ -56,7 +56,7 @@ public class Main {
     }
 
     private static void mostrarMenu() {
-        System.out.println("=== EJERCICIOS DEL PATRÓN SINGLETON ===");
+        System.out.println("=== MENÚ ===");
         System.out.println("1. Configuración inicial");
         System.out.println("2. Gestor de conexión a base de datos");
         System.out.println("3. Logger");
